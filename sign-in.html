@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synergy Innovative Sign In</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene"></div>
+<main class="auth-layout">
+<form class="signup-card" novalidate>
+<p class="eyebrow">Welcome Back</p>
+<h1>Sign In</h1>
+<p class="subtitle">Access your Synergy workspace and continue your projects.</p>
+
+<label for="signin-email">Email</label>
+<input id="signin-email" type="email" placeholder="you@company.com" autocomplete="email" required>
+
+<label for="signin-password">Password</label>
+<div class="password-wrap">
+<input id="signin-password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+<button type="button" class="toggle-password" data-target="signin-password" aria-label="Show or hide password">Show</button>
+</div>
+
+<button type="submit" class="submit-btn">Sign In</button>
+<p class="signin-text">Need an account? <a href="sign-up.html">Sign Up</a></p>
+</form>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>

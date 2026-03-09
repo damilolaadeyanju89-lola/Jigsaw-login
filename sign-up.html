@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synergy Innovative Sign Up</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene"></div>
+<main class="auth-layout">
+<form class="signup-card" id="signup-form" novalidate>
+<p class="eyebrow">Create Account</p>
+<h1>Sign Up</h1>
+<p class="subtitle">Set up your profile in a few quick steps.</p>
+
+<label for="fullName">Full name</label>
+<input id="fullName" name="fullName" type="text" placeholder="Lola Jane Ade" autocomplete="name" required>
+
+<label for="phoneNumber">Phone number</label>
+<input id="phoneNumber" name="phoneNumber" type="tel" placeholder="09017850778" autocomplete="tel" required>
+
+<label for="password">Password</label>
+<div class="password-wrap">
+<input id="password" name="password" type="password" placeholder="Create a password" autocomplete="new-password" minlength="8" required>
+<button type="button" class="toggle-password" data-target="password" aria-label="Show or hide password">Show</button>
+</div>
+
+<label for="confirmPassword">Confirm password</label>
+<div class="password-wrap">
+<input id="confirmPassword" name="confirmPassword" type="password" placeholder="Re-enter your password" autocomplete="new-password" required>
+<button type="button" class="toggle-password" data-target="confirmPassword" aria-label="Show or hide confirm password">Show</button>
+</div>
+
+<p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+<button type="submit" class="submit-btn">Sign Up</button>
+<p class="signin-text">Already have an account? <a href="sign-in.html">Sign In</a></p>
+</form>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
